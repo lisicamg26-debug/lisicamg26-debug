@@ -3,14 +3,17 @@
 <!--
 **lisicamg26-debug/lisicamg26-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Привіт! Я Наталя
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Переходжу в сферу IT Business Analysis. Навчаюся системно працювати з вимогами, процесами та документацією.
+
+## Чому навчаюся та над чим працюю
+- Збір та аналіз вимог
+- Робота зі стейкхолдерами
+- Моделювання процесів (User Stories, Use Cases, діаграми)
+- Робота з Git та версіонуванням коду
+
+## Навички та інструменти
+- Аналіз і планування: SDLC, Agile / Scrum, Kanban
+- Інструменти: Trello, GitHub
+- Мови: Українська, Англійська (в процесі розвитку)
