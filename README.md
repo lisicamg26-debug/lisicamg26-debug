@@ -1,14 +1,14 @@
-## Привіт! Я Наталя
+## Hi! I'm Natalia
 
-Переходжу в сферу IT Business Analysis. Навчаюся системно працювати з вимогами, процесами та документацією.
+Transitioning into IT Business Analysis. Learning to work systematically with requirements, processes, and documentation.
 
-## Чому навчаюся та над чим працюю
-- Збір та аналіз вимог
-- Робота зі стейкхолдерами
-- Моделювання процесів (User Stories, Use Cases, діаграми)
-- Робота з Git та версіонуванням коду
+## What I'm learning and working on
+- Requirements gathering and analysis
+- Working with stakeholders
+- Process modeling (User Stories, Use Cases, diagrams)
+- Working with Git and version control
 
-## Навички та інструменти
-- Аналіз і планування: SDLC, Agile / Scrum, Kanban
-- Інструменти: Trello, GitHub
-- Мови: Українська, Англійська (в процесі розвитку)
+## Skills and tools
+- Analysis and planning: SDLC, Agile / Scrum, Kanban
+- Tools: Trello, GitHub
+- Languages: Ukrainian, English (in progress)
