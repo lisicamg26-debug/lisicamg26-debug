@@ -1,4 +1,4 @@
-##Junior Business Analysis IT
+## Junior Business Analysis IT
 ## Hi! I'm Natalia
 
 Transitioning into IT Business Analysis. Learning to work systematically with requirements, processes, and documentation.
