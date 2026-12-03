@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**lisicamg26-debug/lisicamg26-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 ## Привіт! Я Наталя
 
 Переходжу в сферу IT Business Analysis. Навчаюся системно працювати з вимогами, процесами та документацією.
